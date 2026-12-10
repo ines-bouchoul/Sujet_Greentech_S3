@@ -18,8 +18,11 @@ Ce projet s'appuie sur le défi ouvert Challenge Enedis ([data.gouv.fr](https://
 
 | Rendu        | Lien  |
 | ------------- | ----------- |
-| La maquette Canva   | ([Maquette Canva](https://canva.link/yy1onfxnlfqi4ih)) |
-| Le rapport Power BI     | (Rapport Power BI) |
-| Le document technqique   | (Rapport Power BI) |
+| La maquette Canva   | [Maquette Canva](https://canva.link/yy1onfxnlfqi4ih) |
+| Application Power BI   | (Rapport Power BI) |
+| Vidéo de démonstration   | (Vidéo de démonstration de l'application) |
+| Documentation technique   | ( ) |
+| Documentation fonctionnelle   | () |
+
 
 
