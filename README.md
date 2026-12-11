@@ -1,28 +1,35 @@
-# Projet Power BI SD2
-Application Power BI permettant d'établir un état des lieux de la performance énergétique des logements (DPE) d'une ville, réalisée pour le compte d'Enedis par GreenTech Solutions (société de service fictive).
+# Sujet_Greentech_S3
 
-## Contexte du projet 
+Rapport Power BI réalisé par GreenTech Solutions à la demande d'Enedis: un état des lieux de la performance énergétique des logements, à partir des diagnostics DPE de l'ADEME.
 
-Avec l'accélération du changement climatique et la hausse des prix de l'énergie, la sobriété énergétique est au cœur des préoccupations des Français. Enedis sollicite GreenTech Solutions afin de disposer d'un tableau de bord interactif et maintenable en autonomie sur la performance énergétique des logements.
+Périmètre de l'Isère et les Alpes-Maritimes, DPE réalisés en 2024 et 2025 sur des logements existants et neufs ainsi qu'une comparaison entre Grenoble et Nice.
 
-Ce projet s'appuie sur le défi ouvert Challenge Enedis ([data.gouv.fr](https://defis.data.gouv.fr/defis/diagnostics-de-performance-energetique)).
+## Liens
 
-## L'équipe GreenTech Solutions 
+- Rapport publié sur Power BI : https://app.powerbi.com/groups/me/reports/73061fab-7fe8-4348-bdc3-7c9088bd46ff?ctid=a51a6642-5911-4306-a13c-f4731ab9c63f
+- Maquette (Canva) : https://canva.link/h3pzkaohppoeoes
+- Vidéo de démonstration (YouTube, privée) : https://www.youtube.com/watch?v=PUOQ9ZrOjBQ
 
-| Nom       | Fonction |
-| ------------- | ----------- |
-| Nom    | Fonction |
+## Contenu du dépôt
 
+| Fichier | Description |
+| --- | --- |
+| `Sujet_Greentech_S3.pbix` | Rapport Power BI |
+| `docs/Documentation_technique.pdf` | Documentation développeur |
+| `docs/Documentation_fonctionnelle.pdf` | Documentation utilisateur |
+| `docs/Maquette_Dashboard_GreenTech.pdf` | Maquette du rapport |
+| `data/dpe_isere_alpesmaritimes_2024_2025.csv` | Données DPE de l'ADEME |
 
-## Les différents livrables 
+## Données
 
-| Rendu        | Lien  |
-| ------------- | ----------- |
-| La maquette Canva   | [Maquette Canva](https://canva.link/yy1onfxnlfqi4ih) |
-| Application Power BI   | (Rapport Power BI) |
-| Vidéo de démonstration   | (Vidéo de démonstration de l'application) |
-| Documentation technique   | ( ) |
-| Documentation fonctionnelle   | () |
+- [DPE logements existants (dpe03existant)](https://data.ademe.fr/datasets/dpe03existant)
+- [DPE logements neufs (dpe02neuf)](https://data.ademe.fr/datasets/dpe02neuf)
+
+Extraction par l'API de l'ADEME et filtre sur les départements 38 et 06 et sur la période du 01/01/2024 au 31/12/2025.
+
+## Membres du groupe
+
+Sirine JAAFARI, Inès BOUCHOUL, Chaima ABDELAZIZ
 
 
 
